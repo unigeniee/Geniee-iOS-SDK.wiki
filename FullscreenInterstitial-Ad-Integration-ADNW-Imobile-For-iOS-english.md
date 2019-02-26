@@ -5,9 +5,6 @@ Describe the implementation procedure to mediate Imobile with FullscreenIntersti
 [Startup](Install-iOS-SDK-english.md)<br>
 [Implementation of fullscreen interstitial advertisement](FullscreenInterstitial-For-iOS-english.md)
 
-# Cocoapods integration
-
-* No support
 
 # Manual integration
 * Currently Geniee Mediation SDK is working well with Imobile SDK version 2.0.29
