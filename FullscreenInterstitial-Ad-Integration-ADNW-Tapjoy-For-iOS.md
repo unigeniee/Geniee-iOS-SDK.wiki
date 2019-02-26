@@ -49,7 +49,7 @@ StoreKit (Can be marked Optional for compatibility with older versions iOS)
 
 # Adapterの導入
 
-- Zucks SDK Adapter をドラッグアンドドロップでプロジェクトにコピーして追加してください。
+- Tapjoy SDK Adapter をドラッグアンドドロップでプロジェクトにコピーして追加してください。
 
 ```
 fullscreenMediation/Tapjoy/GNSAdapterTapjoyFullscreenInterstitialAd.h
