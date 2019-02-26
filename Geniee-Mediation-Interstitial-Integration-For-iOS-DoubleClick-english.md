@@ -54,6 +54,10 @@ Please refer to the introduction method from the link of the ad network from the
 | [AppLovin](FullscreenInterstitial-Ad-Integration-ADNW-Applovin-For-iOS) | 5.0.1 | 
 | [Nend](FullscreenInterstitial-Ad-Integration-ADNW-Nend-For-iOS) | 5.0.2 | 
 | [Zucks](FullscreenInterstitial-Ad-Integration-ADNW-Zucks-For-iOS) | 4.7.8 |
+| [Tapjoy](FullscreenInterstitial-Ad-Integration-ADNW-Tapjoy-For-iOS-english) | 12.0.0 | 
+| [UnityAds](FullscreenInterstitial-Ad-Integration-ADNW-UnityAds-For-iOS-english) | 2.3.0 | 
+| [Vungle](FullscreenInterstitial-Ad-Integration-ADNW-Vungle-For-iOS-english) | 6.2.0 | 
+| [i-mobile](FullscreenInterstitial-Ad-Integration-ADNW-Imobile-For-iOS-english) | 2.0.29 |
 
 ## Implementation of fullscreen interstitial
 
