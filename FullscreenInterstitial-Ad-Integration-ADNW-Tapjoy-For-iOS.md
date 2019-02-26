@@ -22,7 +22,6 @@ Cocoapodsで導入していただいた場合、この手順での導入は不�
 
 - FullscreenInterstitialAd-Adnw-SDKS.zipを解凍します。
 - Tapjoy.embeddedframework フォルダーをドラッグアンドドロップでプロジェクトにコピーして追加してください。
-- Tapjoy.embeddedframework フォルダー
 - Tapjoy.frameworkのフォルダのパスをTarget > Build Settings> Framework Search Pathsに追加してください。
 
 必要なフレームワークを Build Phases > Link Binary With Libraries に追加してください。
